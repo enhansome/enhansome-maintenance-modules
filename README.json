@@ -39,7 +39,7 @@
             "open_issues": 128,
             "owner": "standard",
             "repo": "standard",
-            "stars": 29425,
+            "stars": 29428,
             "topics": [
               "development",
               "ecmascript",
@@ -182,7 +182,7 @@
             "open_issues": 55,
             "owner": "raineorshine",
             "repo": "npm-check-updates",
-            "stars": 10335,
+            "stars": 10334,
             "topics": [
               "npm",
               "npm-check-updates"
@@ -286,7 +286,7 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T14:57:38Z",
+            "last_commit": "2026-11-29T02:58:25Z",
             "open_issues": 412,
             "owner": "semantic-release",
             "repo": "semantic-release",
@@ -402,7 +402,7 @@
             "open_issues": 2,
             "owner": "xojs",
             "repo": "xo",
-            "stars": 7996,
+            "stars": 7995,
             "topics": [
               "best-practices",
               "code-style",
@@ -456,7 +456,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:51:10.849Z",
+    "last_updated": "2026-11-29T08:38:06.725Z",
     "original_repository_info": {
       "archived": false,
       "description": "a list of modules that are useful for maintaining or developing modules",
